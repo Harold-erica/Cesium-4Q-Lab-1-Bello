@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Webpage</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="Harold Bello">
+</head>
+
+<body>
+
+<form name="user-form" action="checkout.html" onsubmit="return validateForm();">
+
+<label for="user">Your name:</label>
+<input type="text" name="user" id="user" required>
+
+<br><br>
+
+<h3>Items :</h3>
+<label>Apple = 35 pesos</label>
+<label>| Orange = 50 pesos</label>
+
+<br><br>
+
+<label>How many apples would you like?</label>
+<input type="number" name="apple" min="0" value="0">
+
+<br><br>
+
+<label>How many oranges would you like?</label>
+<input type="number" name="orange" min="0" value="0">
+
+<br><br>
+
+<label for="payment">How much money do you have?</label>
+<input type="number" name="payment" id="payment" required>
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<script src="index.js"></script>
+
+</body>
+</html>
